@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.pytest_cache/
+
+# Environment / Secrets
+.env
+.streamlit/secrets.toml
+
+# Local runtime artifacts
+data/uploads/*
+!data/uploads/.gitkeep
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+models/*.joblib
+!models/.gitkeep
+reports/*.pdf
+!reports/.gitkeep
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
